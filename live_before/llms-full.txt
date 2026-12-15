@@ -1,0 +1,391 @@
+# S-1 Teknologi Informasi Unjaya, konsentrasi Keamanan Siber (teks lengkap)
+
+> Program Studi S-1 Teknologi Informasi Universitas Jenderal Achmad Yani Yogyakarta (Unjaya), dengan kekhususan keamanan siber (cyber security) bertagline Hack4Defense yang berfokus pada sistem pertahanan: ethical hacking, forensik digital, dan pasukan siber kampus. Sumber: https://ti.unjaya.ac.id/. Diperbarui 2026-11-08.
+
+## Profil
+
+- Jenjang: Sarjana (S-1)
+- Konsentrasi: Keamanan Siber (Cyber Security), tagline Hack4Defense (hack for defense), berfokus pada sistem pertahanan
+- Fakultas: Fakultas Teknik dan Teknologi Informasi (FTTI)
+- Perguruan tinggi: Universitas Jenderal Achmad Yani Yogyakarta (Unjaya), di bawah naungan Yayasan Kartika Eka Paksi
+- Lokasi: Kampus 1, Jl. Siliwangi, Ringroad Barat, Banyuraden, Gamping, Sleman, Daerah Istimewa Yogyakarta 55293
+- Kontak: Instagram @ti.unjaya, telepon (0274) 552489, email info@unjaya.ac.id
+- Pendaftaran: https://pmb.unjaya.ac.id
+
+## Mengapa keamanan siber penting
+
+Perpres Nomor 47 Tahun 2023 tentang Strategi Keamanan Siber Nasional menetapkan peningkatan kapabilitas, kapasitas, dan kualitas sebagai salah satu dari delapan fokus area (Pasal 6 huruf f). Fokus area ini mencakup pengembangan kurikulum keamanan siber di pendidikan tinggi (Pasal 12 huruf a), program keterampilan dan pelatihan sumber daya manusia (huruf b), dan riset keamanan siber (huruf e). Sumber: https://peraturan.bpk.go.id/Details/255542
+
+UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi mewajibkan pengendali data pribadi melindungi dan memastikan keamanan data pribadi yang diprosesnya (Pasal 35). Pengendali data pribadi mencakup setiap orang, badan publik, dan organisasi internasional (Pasal 1 angka 4). Sumber: https://peraturan.bpk.go.id/Details/229798
+
+Kurikulum dan riset prodi berada di dua butir Pasal 12 itu: kurikulum keamanan siber di pendidikan tinggi dan riset keamanan siber.
+
+## Apa yang dipelajari (kelompok mata kuliah Kurikulum 2025)
+
+Pengelompokan disusun dari nama mata kuliah. Keterangan dalam kurung: semester dan SKS.
+
+- Dasar keamanan dan kriptografi: Pengantar Keamanan Siber (semester 1, 2 SKS), Proteksi dan Keamanan Data (semester 2, 2 SKS), Kriptografi (semester 3, 3 SKS).
+- Pengujian dan analisis ancaman: Peretasan Beretika (semester 2, 3 SKS), Analisis Malware (semester 4, 2 SKS), Analisis Keamanan Siber (semester 7, 3 SKS).
+- Pertahanan, audit, dan operasi keamanan: Sistem Pertahanan Jaringan Komputer (semester 5, 3 SKS), Audit Keamanan Informasi (semester 6, 3 SKS), Operasi Keamanan Siber (semester 7, 3 SKS).
+- Forensik digital: Forensika Digital (semester 7, 3 SKS), Forensik Perangkat Bergerak (pilihan, 3 SKS).
+- Pertahanan negara dan ketahanan: Peperangan Elektronika (semester 2, 3 SKS), Peperangan Siber (semester 2, 3 SKS), Teknologi Ketahanan (semester 3, 2 SKS), Intelijen Sistem Geospatial (pilihan, 3 SKS).
+- Fondasi infrastruktur: Jaringan Komputer Dasar (semester 1, 3 SKS), Sistem Operasi (semester 2, 3 SKS), Jaringan Komputer Lanjut (semester 3, 3 SKS), Manajemen Server (semester 4, 3 SKS), Komputasi Awan (semester 5, 3 SKS), Jaringan Nirkabel (pilihan, 3 SKS).
+
+## Orientasi pertahanan negara
+
+Unjaya berada di bawah naungan Yayasan Kartika Eka Paksi. Visi prodi menyebut peran aktif dalam penguatan ketahanan nasional di bidang cyber security. Kurikulum 2025 memuat Peperangan Elektronika, Peperangan Siber, dan Teknologi Ketahanan sebagai mata kuliah wajib, dan Intelijen Sistem Geospatial sebagai pilihan. Pada TA 2024/2025 prodi membuka Kelas Prajurit, kelas khusus prajurit TNI untuk konsentrasi Keamanan Siber (arsip: https://web.archive.org/web/20240720031521/https://ti.unjaya.ac.id/berita/kelas-keamanan-siber-khusus-prajurit-tni-ta-2024-2025/).
+
+## Kode mata kuliah
+
+Kode terdiri atas prefiks (TIF, FTI, atau MKU), dua digit tahun kurikulum, satu digit SKS, dan dua digit nomor urut. Contoh: TIF25301 adalah mata kuliah Teknologi Informasi, Kurikulum 2025, 3 SKS, nomor urut 01.
+
+## Kurikulum 2025 (146 SKS)
+Halaman: https://ti.unjaya.ac.id/kurikulum/2025/
+Praktikum melekat pada mata kuliah, tidak dipisah sebagai mata kuliah tersendiri.
+
+### Semester 1 (20 SKS)
+
+- TIF25301 Jaringan Komputer Dasar, 3 SKS
+- TIF25202 Aljabar Linier, 2 SKS
+- TIF25203 Pemikiran Desain, 2 SKS
+- TIF25304 Sistem Digital, 3 SKS
+- TIF25205 Pengantar Keamanan Siber, 2 SKS
+- TIF25306 Pemrograman Dasar, 3 SKS
+- TIF25307 Interaksi Manusia dan Komputer, 3 SKS
+- TIF25208 Matematika Diskrit, 2 SKS
+
+### Semester 2 (19 SKS)
+
+- TIF25309 Peperangan Elektronika, 3 SKS
+- TIF25310 Peperangan Siber, 3 SKS
+- TIF25311 Sistem Operasi, 3 SKS
+- TIF25212 Statistika, 2 SKS
+- TIF25313 Pemrograman Berorientasi Obyek, 3 SKS
+- TIF25214 Proteksi dan Keamanan Data, 2 SKS
+- TIF25315 Peretasan Beretika, 3 SKS
+
+### Semester 3 (22 SKS)
+
+- FTI25202 Teknologi Ketahanan, 2 SKS
+- FTI25201 Bahasa Inggris Komunikasi, 2 SKS
+- TIF25316 Jaringan Komputer Lanjut, 3 SKS
+- TIF25317 Rekayasa Perangkat Lunak, 3 SKS
+- TIF25318 Kriptografi, 3 SKS
+- TIF25319 Basis Data, 3 SKS
+- TIF25320 Pengembangan Aplikasi Web, 3 SKS
+- TIF25321 Penambangan Data, 3 SKS
+
+### Semester 4 (20 SKS)
+
+- MKU25206 Bahasa Indonesia, 2 SKS
+- MKU25202 Literasi Dasar, 2 SKS
+- MKU25201 Nilai-Nilai Kejuangan Jenderal Achmad Yani, 2 SKS
+- MKU25204 Pancasila, 2 SKS
+- MKU25205 Agama, 2 SKS
+- MKU25203 Kewarganegaraan, 2 SKS
+- TIF25322 Manajemen Server, 3 SKS
+- TIF25223 Analisis Malware, 2 SKS
+- TIF25324 Basis Data Lanjut, 3 SKS
+
+### Semester 5 (21 SKS)
+
+- TIF25325 Internet of Things, 3 SKS
+- TIF25326 Kecerdasan Buatan, 3 SKS
+- TIF25327 Manajemen Proyek, 3 SKS
+- TIF25328 Komputasi Awan, 3 SKS
+- TIF25329 Metodologi Riset, 3 SKS
+- TIF25330 Pengembangan Aplikasi Web Lanjut, 3 SKS
+- TIF25331 Sistem Pertahanan Jaringan Komputer, 3 SKS
+
+### Semester 6 (16 SKS)
+
+- TIF25432 Capstone 1, 4 SKS
+- TIF25333 Audit Keamanan Informasi, 3 SKS
+- TIF25334 Komunikasi Interpersonal, 3 SKS
+- TIF25335 Pemrograman Perangkat Bergerak, 3 SKS
+- TIF25336 Sistem Arsitektur Perusahaan, 3 SKS
+
+### Semester 7 (22 SKS)
+
+- TIF25437 Capstone 2, 4 SKS
+- TIF25338 Analisis Keamanan Siber, 3 SKS
+- TIF25339 Forensika Digital, 3 SKS
+- TIF25340 Operasi Keamanan Siber, 3 SKS
+- TIF25341 Perencanaan Sumber Daya Perusahaan, 3 SKS
+- TIF25342 Kerja Praktik, 3 SKS
+- Mata Kuliah Pilihan, 3 SKS (dari daftar pilihan)
+
+### Semester 8 (6 SKS)
+
+- TIF25643 Tugas Akhir, 6 SKS
+
+### Mata kuliah pilihan (slot semester 7)
+
+- TIF25344 Jaringan Nirkabel, 3 SKS
+- TIF25345 Jaringan Sensor Nirkabel, 3 SKS
+- TIF25346 Analitik Big Data, 3 SKS
+- TIF25347 Forensik Perangkat Bergerak, 3 SKS
+- TIF25348 Ekonomi Digital, 3 SKS
+- TIF25349 Machine Learning, 3 SKS
+- TIF25350 Intelijen Sistem Geospatial, 3 SKS
+
+## Kurikulum 2022 (146 SKS)
+Halaman: https://ti.unjaya.ac.id/kurikulum/2022/
+
+### Semester 1 (20 SKS)
+
+- MKU22201 Pendidikan Bahasa Indonesia, 2 SKS
+- MKU22202 Literasi Dasar, 2 SKS
+- TIF22204 Pemikiran Desain, 2 SKS
+- TIF22308 Sistem Digital, 3 SKS
+- TIF22202 Kewaspadaan Keamanan Siber, 2 SKS
+- TIF22107 Praktikum Strategi Keamanan Siber, 1 SKS
+- TIF22205 Konsep Pemrograman, 2 SKS
+- TIF22106 Praktikum Konsep Pemrograman, 1 SKS
+- TIF22301 Interaksi Manusia dan Komputer, 3 SKS
+- TIF22203 Matematika Diskrit, 2 SKS
+
+### Semester 2 (20 SKS)
+
+- MKU22204 Nilai Kejuangan Jenderal Achmad Yani, 2 SKS
+- MKU22203 Pendidikan Pancasila, 2 SKS
+- TIF22309 Peperangan Asimetris, 3 SKS
+- TIF22210 Proteksi dan Keamanan Data, 2 SKS
+- TIF22211 Sistem Pengoperasian, 2 SKS
+- TIF22112 Praktikum Sistem Pengoperasian, 1 SKS
+- TIF22213 Aljabar Linier, 2 SKS
+- TIF22314 Pemrograman Berorientasi Obyek, 3 SKS
+- TIF22115 Praktikum Pemrograman Berorientasi Obyek, 1 SKS
+- TIF22216 Statistika, 2 SKS
+
+### Semester 3 (22 SKS)
+
+- MKU22206 Pendidikan Agama, 2 SKS
+- MKU22205 Pendidikan Kewarganegaraan, 2 SKS
+- TIF22221 Peperangan Elektronika, 2 SKS
+- TIF22126 Praktikum Peperangan Elektronika, 1 SKS
+- TIF22218 Jaringan Komputer Dasar, 2 SKS
+- TIF22124 Praktikum Jaringan Komputer Dasar, 1 SKS
+- TIF22322 Peretasan Beretika, 3 SKS
+- TIF22217 Basis Data, 2 SKS
+- TIF22123 Praktikum Basis Data, 1 SKS
+- TIF22220 Pengembangan Aplikasi Web, 2 SKS
+- TIF22125 Praktikum Pengembangan Aplikasi Web, 1 SKS
+- TIF22319 Penambangan Data, 3 SKS
+
+### Semester 4 (19 SKS)
+
+- TIF22229 Jaringan Komputer Lanjut, 2 SKS
+- TIF22133 Praktikum Jaringan Komputer Lanjut, 1 SKS
+- FTI22201 Bahasa Inggris Komunikasi, 2 SKS
+- TIF22330 Komputasi Awan, 3 SKS
+- TIF22227 Analisis Malware, 2 SKS
+- TIF22331 Kriptografi, 3 SKS
+- TIF22228 Basis Data Lanjut, 2 SKS
+- TIF22132 Praktikum Basis Data Lanjut, 1 SKS
+- TIF22334 Rekayasa Perangkat Lunak, 3 SKS
+
+### Semester 5 (22 SKS)
+
+- TIF22335 Internet of Things, 3 SKS
+- TIF22336 Kecerdasan Buatan, 3 SKS
+- TIF22337 Manajemen Proyek, 3 SKS
+- TIF22338 Manajemen Server, 3 SKS
+- TIF22339 Metodologi Riset, 3 SKS
+- TIF22240 Pengembangan Aplikasi Web Lanjut, 2 SKS
+- TIF22141 Praktikum Manajemen Server, 1 SKS
+- TIF22142 Praktikum Pengembangan Aplikasi Web Lanjut, 1 SKS
+- TIF22343 Sistem Pertahanan Jaringan Komputer, 3 SKS
+
+### Semester 6 (20 SKS)
+
+- FTI22202 Kewirausahaan Teknologi, 2 SKS
+- TIF22344 Audit Keamanan Informasi, 3 SKS
+- TIF22345 Intelijen Sistem Geospatial, 3 SKS
+- TIF22346 Komunikasi Interpersonal, 3 SKS
+- TIF22347 Pemrograman Perangkat Bergerak, 3 SKS
+- TIF22148 Praktikum Pemrograman Perangkat Bergerak, 1 SKS
+- TIF22249 Proyek Teknologi Informasi, 2 SKS
+- TIF22350 Sistem Arsitektur Perusahaan, 3 SKS
+
+### Semester 7 (17 SKS)
+
+- TIF22351 Analisis Keamanan Siber, 3 SKS
+- TIF22352 Forensika Digital, 3 SKS
+- TIF22353 Operasi Keamanan Siber, 3 SKS
+- TIF22354 Perencanaan Sumber Daya Perusahaan, 3 SKS
+- TIF22255 Praktik Kerja Lapangan, 2 SKS
+- Mata Kuliah Pilihan, 3 SKS (dari daftar pilihan)
+
+### Semester 8 (6 SKS)
+
+- TIF22661 Tugas Akhir, 6 SKS
+
+### Mata kuliah pilihan (slot semester 7)
+
+- TIF22356 Jaringan Nirkabel, 3 SKS
+- TIF22357 Jaringan Sensor Nirkabel, 3 SKS
+- TIF22358 Analitik Big Data, 3 SKS
+- TIF22359 Forensik Perangkat Bergerak, 3 SKS
+- TIF22360 Ekonomi Digital, 3 SKS
+
+## Perbedaan Kurikulum 2025 dan 2022
+
+- Kurikulum 2022 memuat 13 mata kuliah praktikum tersendiri; pada Kurikulum 2025 praktikum melekat pada mata kuliahnya, sehingga materi teknis dan praktik tetap diajarkan. Contohnya Jaringan Komputer Dasar 3 SKS, yang pada Kurikulum 2022 terdiri atas 2 SKS kuliah dan 1 SKS praktikum.
+- Kurikulum 2025 memuat Capstone 1 (semester 6) dan Capstone 2 (semester 7).
+- Enam mata kuliah umum (MKU) Kurikulum 2025 berada di semester 4; pada Kurikulum 2022 tersebar di semester 1 sampai 3.
+- Mata kuliah yang tidak ada di Kurikulum 2022 antara lain Pengantar Keamanan Siber, Peperangan Siber, Teknologi Ketahanan, dan Machine Learning (pilihan).
+- Intelijen Sistem Geospatial: pilihan di Kurikulum 2025, wajib semester 6 di Kurikulum 2022.
+
+## Tugas Akhir: bisa lulus tanpa skripsi
+
+Di Unjaya, Tugas Akhir tidak harus berupa skripsi. Bentuk Tugas Akhir program sarjana antara lain skripsi, prototipe, dan proyek. Salah satu jalurnya adalah menulis artikel ilmiah: artikel mahasiswa yang terbit di jurnal nasional terakreditasi atau jurnal internasional bereputasi dapat disetarakan dengan Tugas Akhir.
+
+Syarat: mahasiswa program sarjana minimal semester 5; artikel sesuai bidang ilmu; mahasiswa sebagai penulis pertama dan korespondensi; dosen Unjaya pendamping sebagai penulis kedua dan seterusnya; afiliasi Universitas Jenderal Achmad Yani Yogyakarta; status artikel minimal accepted.
+
+Nilai rekognisi: A untuk jurnal minimal Sinta 3, prosiding internasional, atau jurnal internasional bereputasi; A- untuk jurnal Sinta 4 atau jurnal internasional tidak bereputasi yang terverifikasi bukan jurnal predator. Sumber: Pedoman Tugas Akhir Universitas Jenderal Achmad Yani Yogyakarta, Biro Pengembangan Pembelajaran, 2025. Ketentuan teknis rekognisi ditetapkan program studi. Halaman: https://ti.unjaya.ac.id/tugas-akhir/
+
+## Biaya pendidikan (TA 2026/2027)
+
+Sumber: lampiran SK Rektor Unjaya Nomor Skep/116/UNJAYA/X/2025 (14 Oktober 2025), untuk Gelombang Khusus dan Gelombang 1.
+
+- Semester 1: Rp9.530.000
+- Semester 2: Rp9.420.000
+- Semester 3: Rp4.750.000
+- Semester 4: Rp4.530.000
+- Semester 5: Rp4.640.000
+- Semester 6: Rp4.090.000
+- Semester 7: Rp7.400.000
+- Semester 8: Rp2.640.000
+- Total delapan semester: Rp47.000.000
+
+Rincian semester 1: SPP tetap Rp1.600.000, SPP variabel Rp110.000 x 20 SKS = Rp2.200.000, sumbangan pengembangan Rp5.000.000, dana implementasi tridharma Rp380.000, praktikum Rp350.000. Gelombang 2 dan 3 menambah Rp500.000 dan Rp1.000.000 di semester 1. Semester 1 dapat diangsur tiga kali, semester berikutnya dua kali. Sudah termasuk jas almamater, PKKMB, asuransi kecelakaan, UTS, UAS, tugas akhir, praktikum, dan sertifikasi di semester 7. Belum termasuk pendidikan karakter Achmad Yani Muda (Rp1.500.000 semester 1, Rp750.000 semester 3, Rp250.000 semester 6), wisuda, dan rekognisi MBKM. Biaya terbaru: https://pmb.unjaya.ac.id/biaya/
+
+## Berita: The Best Paper Senastindo 2026, riset perang kognitif
+
+Halaman: https://ti.unjaya.ac.id/berita/best-paper-senastindo-2026-perang-kognitif/
+
+Ir. Dedy Hariyadi, S.T., M.Kom., Lisa Rahmawati, dan Awalisani Umiyati meraih The Best Paper Senastindo ke-8 di Akademi Angkatan Udara dengan riset pemetaan teknik perang kognitif dari 5.934 laporan ancaman siber di OpenCTI. Senastindo ke-8 berlangsung 19 November 2026 di Akademi Angkatan Udara, Yogyakarta. Dari 5.934 laporan (2011-2026), 28 laporan (0,47%) memenuhi kriteria operasi pengaruh dan disinformasi. Penyiapan sumber daya 34% dan pengintaian 14% pada pemetaan MITRE ATT&CK; pembuatan dan pengambilalihan akun masing-masing di 10 laporan. Tiga pola: operasi pengaruh, deepfake sebagai umpan, perusakan data dengan intimidasi. 2.926 domain, 33 dipakai lebih dari satu kampanye. Sumber: KRJogja, 21 November 2026, https://www.krjogja.com/pendidikan/1247664856/lewat-riset-perang-kognitif-dosen-dan-mahasiswa-unjaya-raih-the-best-paper-senastindo-2026
+
+## Berita: inovasi keamanan siber di 4th Technovation FTTI 2026
+
+Halaman: https://ti.unjaya.ac.id/berita/inovasi-keamanan-siber-technovation-2026/
+
+Pada 4 Juni 2026 di Auditorium Kampus 1 Unjaya, dua tim mahasiswa konsentrasi Keamanan Siber Prodi Teknologi Informasi tampil di 4th Technovation FTTI 2026. Tim Maling Digital (Mahendra Wibisono, Nofa Anggun, Evelien Fransiska Polnaya, Lisa Rahmawati, Aulia Reisya Barliana) meraih Juara Favorit dengan WiPiDuck-NG, media belajar red teaming yang memakai Raspberry Pi Pico W dan ATtiny85 untuk meniru USB HID dalam lingkungan uji terkendali; pendamping akademik Ir. Dedy Hariyadi, S.T., M.Kom. (mata kuliah Project Based Learning), mentor praktisi FaRa (pendiri NgeSec Yogyakarta). Tim TeknoFas menampilkan TeknoFas MDM, pengelolaan perangkat Android terpusat berbasis perangkat lunak bebas dan sumber terbuka. Sumber: KRJogja, 20 Juni 2026, https://www.krjogja.com/peristiwa/1247433962/mahasiswa-unjaya-kembangkan-inovasi-keamanan-siber
+
+## Buku karya peneliti
+
+Halaman: https://ti.unjaya.ac.id/buku/
+
+- Buku Panduan Dasar Forensik Digital. Penulis: Dedy Hariyadi, Bambang Sadewo, Kholis Munajat, Dimas Pratama, Nur Rosid Wakhid Wahyudi, Velisia Amanda Khafid, Bagas Saktiawan Prasojo, Benyamin Armanto Ngadu Djawa, Ahmad Gofiansah, dan Achmad Alief. Penerbit Baskara Media (Aditya Media Group), Yogyakarta, November 2022, viii + 42 halaman, ISBN 978-623-7446-64-4. Gratis: https://ti.unjaya.ac.id/buku-panduan-dasar-forensik-digital/
+- Dari Pelajar ke Digital Defender: Memahami Keamanan Siber dari Dasar. Penulis: Dana Dyaksa Haidar Alanza, Arief Ikhwan Wicaksono, Dedy Hariyadi, dan Mardhani Riasetiawan. Penerbit Lakeisha, Klaten, Januari 2026, 86 halaman, ISBN 978-634-269-107-6. Berbayar: https://www.penerbitlakeisha.com/detail_buku.php?id=2682
+- Analisis Malware Cerdas Berbasis AI. Penulis: Zaky Nour Rizqy, Ahmad Ashari, Mardhani Riasetiawan, Arief Ikhwan Wicaksono, Ariesta Wibisono Anditya, dan Agus Warseno. Penerbit Lakeisha, Klaten, Oktober 2025, 58 halaman, ISBN 978-623-119-935-5. Berbayar: https://www.penerbitlakeisha.com/detail_buku.php?id=2628
+- Cloud Computing: Konseptualisasi, Virtualisasi, Implementasi. Penulis: Rama Sahtyawan, Ahmad Nurhidayat, dan Zaky Nour Rizqy. Penerbit Lakeisha, Klaten, 2025, 106 halaman, ISBN 978-634-269-053-6. Topik: konsep dasar, virtualisasi, dan implementasi komputasi awan. Berbayar: https://www.penerbitlakeisha.com/detail_buku.php?id=2756
+- Technopreneurship: Berinovasi dengan AI, Berwirausaha untuk Masa Depan. Penulis: Nafisa Alfi Sa'diya, Kartikasari Putri Sulistyo, Arief Ikhwan Wicaksono, dan Arif Himawan. Kaizen Media Publishing, 2025. Berbayar: https://repositori.kaizenpublisher.co.id/publications/592770/technopreneurship-berinovasi-dengan-ai-berwirausaha-untuk-masa-depan
+- The Independent Woman: Memahami Sisi Lain Wanita Independen. Antologi, dengan Alfirna Rizqi Lahitani sebagai salah satu kontributor. Kuncoro Leadership Training and Consulting, Yogyakarta, 2023, 260 halaman, ISBN 978-623-88358-8-1. Koleksi perpustakaan: https://slims.unjaya.ac.id/index.php?id=9601&p=show_detail
+
+## Buku gratis: Buku Panduan Dasar Forensik Digital
+
+Halaman: https://ti.unjaya.ac.id/buku-panduan-dasar-forensik-digital/
+Unduh: https://www.researchgate.net/publication/365993681_Buku_Panduan_Dasar_Forensik_Digital
+
+Penulis: Dedy Hariyadi, Bambang Sadewo, Kholis Munajat, Dimas Pratama, Nur Rosid Wakhid Wahyudi, Velisia Amanda Khafid, Bagas Saktiawan Prasojo, Benyamin Armanto Ngadu Djawa, Ahmad Gofiansah, Achmad Alief. Penerbit Baskara Media (Aditya Media Group), Yogyakarta, cetakan pertama November 2022, viii + 42 halaman, ISBN 978-623-7446-64-4.
+
+Isi: Bab 1. Pengenalan forensik digital: Definisi forensik, kerangka SNI ISO/IEC 27037:2014, dan kerangka NIST.; Bab 2. Write blocking: Melindungi barang bukti dari perubahan dengan Disk Arbitrator, dari instalasi sampai penggunaan.; Bab 3. Akuisisi barang bukti digital: Membuat citra disk (.dd) dan memeriksa integritasnya dengan nilai hash MD5.; Bab 4. Instalasi Autopsy: Menyiapkan Java Development Kit, Sleuthkit, dan Autopsy berbasis perangkat lunak sumber terbuka.; Bab 5. Kasus baru: Membuat dan membuka kasus, menambahkan sumber data, dan memilih modul ingest.; Bab 6. Analisis artefak: Menganalisis berkas yang terbaca dan memulihkan berkas yang tidak terbaca.; Bab 7. Laporan: Menandai barang bukti, prosedur analisis, dan menyusun laporan.; Bab 8. Penutup: Rangkuman alur pemeriksaan forensik digital.
+
+Buku ini menempatkan forensik digital sebagai identifikasi barang bukti elektronik dan digital untuk mengungkap fakta sebagai upaya penegakan hukum, atas computer crime (contoh web defacement) dan computer-related crime (contoh pengancaman lewat pesan singkat, pencemaran nama baik di media sosial).
+
+## Sertifikasi: MikroTik MTCNA dan BNSP
+
+Halaman: https://ti.unjaya.ac.id/sertifikasi/
+
+FTTI Unjaya, bekerja sama dengan MikroTik (Latvia), menyelenggarakan training dan sertifikasi MikroTik Certified Network Associate (MTCNA) melalui MikroTik Academy FTTI. Prosedur: pengumuman jadwal dan pendaftaran, pengumuman peserta, training, ujian di hari terakhir. Peserta membawa laptop ber-port RJ45 dan dua kabel UTP 1 meter. Trainer: Chanief Budi Setiawan, S.T., M.Eng. dan Arief Ikhwan Wicaksono, S.Kom., M.Cs. (MikroTik Academy Trainer). Batch 1 berlangsung 26-28 September 2022. Biaya prodi FTTI TA 2026/2027 sudah termasuk sertifikasi semester 7. Sumber: https://web.archive.org/web/20230512161136/https://ti.unjaya.ac.id/training-sertifikasi-mtcna/
+
+BNSP: sertifikasi kompetensi skema Network Administrator Madya (periode pertama untuk mahasiswa semester 6 dan 8), sembilan unit: J.611000.004.01 Merancang pengalamatan jaringan; J.611000.006.01 Merancang keamanan jaringan; J.611000.007.02 Merancang pemulihan jaringan; J.611000.010.02 Memasang jaringan nirkabel; J.611000.011.02 Memasang perangkat jaringan ke dalam sistem jaringan; J.611000.012.02 Mengonfigurasi switch pada jaringan; J.611000.013.02 Mengonfigurasi routing pada perangkat jaringan dalam satu Autonomous System (AS); J.611000.014.02 Mengonfigurasi routing pada perangkat jaringan antar-Autonomous System (AS); J.611000.015.01 Memonitor keamanan dan pengaturan akun pengguna dalam jaringan komputer. Sumber: https://web.archive.org/web/20240720042115/https://ti.unjaya.ac.id/sertifikasi-bnsp/
+
+BNSP skema Cyber Security Analyst (dalam persiapan, https://ti.unjaya.ac.id/sertifikasi/bnsp/cyber-security-analyst/): okupasi Cybersecurity Analyst/Cybersecurity Incident Analyst pada Peta Okupasi Nasional Keamanan Siber (BSSN, 2019), kode 100601.03, KKNI 6. Tugas: menindaklanjuti tiket insiden, menganalisis insiden, memantau penanganan insiden dan ancaman keamanan dalam organisasi, dan menjalankan prosedur dan perintah atasan di pusat operasi keamanan (Security Operation Center). Lingkup: perencanaan program penanganan dan eskalasi insiden; analisis insiden keamanan; koordinasi teknis penanganan insiden; evaluasi insiden; penyediaan laporan penanganan insiden. Persyaratan okupasi: KKNI level 5, pengalaman tim CSIRT, sertifikat okupasi Cybersecurity Operator. Jenjang berikutnya: Incident Response Team Manager. Unit kompetensi dan jadwal diumumkan prodi setelah skema LSP ditetapkan.
+
+## Peneliti
+
+Statistik Google Scholar per 1 Desember 2026.
+
+- Adkhan Sholeh, S.Si., M.Cs.: computer networking, computer system, wireless networking, computer security. 29 sitasi, h-index 3, i10-index 2. Profil: https://ti.unjaya.ac.id/peneliti/adkhan-sholeh/ ; Google Scholar: https://scholar.google.com/citations?user=19rIGd8AAAAJ
+- Alfirna Rizqi Lahitani, S.Kom., M.Eng.: Cybersecurity, Data mining, UI/UX Design, Web Development, Mobile System. 846 sitasi, h-index 6, i10-index 4. Profil: https://ti.unjaya.ac.id/peneliti/alfirna-rizqi-lahitani/ ; Google Scholar: https://scholar.google.com/citations?user=6ssgLCQAAAAJ
+- Arief Ikhwan Wicaksono, S.Kom., M.Cs.: Network Behavior Profiling, Network Anomaly Detection, Cybersecurity. 81 sitasi, h-index 4, i10-index 3. Profil: https://ti.unjaya.ac.id/peneliti/arief-ikhwan-wicaksono/ ; Google Scholar: https://scholar.google.com/citations?user=7IBRX0gAAAAJ
+- Chanief Budi Setiawan, S.T., M.Eng.: Information Technology, Cyber Security, Network Administration. 63 sitasi, h-index 5, i10-index 2. Profil: https://ti.unjaya.ac.id/peneliti/chanief-budi-setiawan/ ; Google Scholar: https://scholar.google.com/citations?user=x4BPJS4AAAAJ
+- Ir. Dedy Hariyadi, S.T., M.Kom.: Digital Forensics, Cybersecurity, Cybersecurity Engineering. 438 sitasi, h-index 11, i10-index 15. Profil: https://ti.unjaya.ac.id/peneliti/dedy-hariyadi/ ; Google Scholar: https://scholar.google.com/citations?user=oz6ds0EAAAAJ
+- Rama Sahtyawan, S.T., M.Cs.: IoT Engineering, Intelligent IoT Systems, Machine Learning for Cybersecurity. 68 sitasi, h-index 5, i10-index 3. Profil: https://ti.unjaya.ac.id/peneliti/rama-sahtyawan/ ; Google Scholar: https://scholar.google.com/citations?user=wV87W4gAAAAJ
+
+## Pertanyaan umum
+
+### Di mana kuliah keamanan siber di Jogja?
+
+Salah satunya di konsentrasi (peminatan) Keamanan Siber, Program Studi S-1 Teknologi Informasi Universitas Jenderal Achmad Yani Yogyakarta (Unjaya), Kampus 1, Jl. Siliwangi, Ringroad Barat, Banyuraden, Gamping, Sleman, Daerah Istimewa Yogyakarta 55293.
+
+### Mengapa memilih TI Unjaya untuk kuliah keamanan siber?
+
+Konsentrasi Keamanan Siber dimulai sejak semester 1, dengan 13 mata kuliah wajib (35 SKS) bertema keamanan dan pertahanan siber di Kurikulum 2025 dan orientasi pada sistem pertahanan. Enam dosen meneliti keamanan siber. Pada 2026, riset perang kognitif dosen dan mahasiswa meraih The Best Paper Senastindo ke-8 di Akademi Angkatan Udara, dan Tim Maling Digital meraih Juara Favorit 4th Technovation FTTI. Tugas Akhir juga bisa ditempuh lewat artikel ilmiah. Selengkapnya: berita The Best Paper Senastindo 2026.
+
+### Apakah Unjaya punya jurusan cyber security?
+
+Unjaya menyelenggarakan kuliah cyber security (keamanan siber) melalui konsentrasi (peminatan) Keamanan Siber pada Program Studi S-1 Teknologi Informasi, Fakultas Teknik dan Teknologi Informasi.
+
+### Mengapa kuliah keamanan siber penting?
+
+Strategi Keamanan Siber Nasional (Perpres Nomor 47 Tahun 2023, Pasal 12 huruf a) memuat pengembangan kurikulum keamanan siber di pendidikan tinggi. UU Nomor 27 Tahun 2022 Pasal 35 mewajibkan pengendali data pribadi melindungi dan memastikan keamanan data pribadi yang diprosesnya.
+
+### Apa saja mata kuliah keamanan siber di TI Unjaya?
+
+Kurikulum 2025 memuat 13 mata kuliah wajib bertema keamanan dan pertahanan siber (35 SKS), antara lain Pengantar Keamanan Siber, Proteksi dan Keamanan Data, Peretasan Beretika, Peperangan Siber, Kriptografi, Analisis Malware, Sistem Pertahanan Jaringan Komputer, Audit Keamanan Informasi, Analisis Keamanan Siber, Forensika Digital, dan Operasi Keamanan Siber. Daftar lengkap ada di halaman Kurikulum 2025.
+
+### Berapa SKS dan berapa lama kuliahnya?
+
+Kurikulum 2025 berjumlah 146 SKS dalam delapan semester: 143 SKS mata kuliah wajib dan 3 SKS mata kuliah pilihan.
+
+### Apa gelar lulusannya?
+
+Sarjana Komputer (S.Kom.), sebagaimana tercantum pada pengumuman Kelas Prajurit TNI TA 2024/2025 di laman prodi.
+
+### Apa itu Program Studi Teknologi Informasi Unjaya?
+
+Program sarjana (S-1) di Fakultas Teknik dan Teknologi Informasi, Universitas Jenderal Achmad Yani Yogyakarta. Prodi ini berfokus pada perancangan, tata kelola, dan pengembangan perangkat dan infrastruktur teknologi informasi, dengan kekhususan keamanan siber (cyber security).
+
+### Apakah ada kuliah keamanan siber di Jogja?
+
+Ada. Salah satunya konsentrasi (peminatan) Keamanan Siber pada S-1 Teknologi Informasi Unjaya, di Kampus 1, Jl. Siliwangi, Ringroad Barat, Banyuraden, Gamping, Sleman, Daerah Istimewa Yogyakarta 55293. Rinciannya ada di halaman Keamanan Siber.
+
+### Mata kuliah keamanan siber apa saja yang dipelajari?
+
+Kurikulum 2025 memuat antara lain Pengantar Keamanan Siber, Proteksi dan Keamanan Data, Peretasan Beretika, Peperangan Siber, Kriptografi, Analisis Malware, Sistem Pertahanan Jaringan Komputer, Audit Keamanan Informasi, Analisis Keamanan Siber, Forensika Digital, dan Operasi Keamanan Siber. Daftar lengkap per semester ada di halaman Kurikulum 2025.
+
+### Siapa peneliti keamanan siber di Prodi Teknologi Informasi Unjaya?
+
+Enam dosen prodi mencantumkan keamanan siber atau keamanan komputer sebagai bidang penelitian di Google Scholar: Adkhan Sholeh, Alfirna Rizqi Lahitani, Arief Ikhwan Wicaksono, Chanief Budi Setiawan, Dedy Hariyadi, dan Rama Sahtyawan. Profil dan publikasi pilihan ada di halaman Peneliti.
+
+### Di mana lulusan bekerja?
+
+Lulusan dapat bekerja di berbagai sektor, baik instansi pemerintahan maupun swasta di berbagai jenis industri.
+
+### Apakah bisa lulus tanpa skripsi?
+
+Bisa. Di Unjaya, Tugas Akhir tidak harus berupa skripsi, sehingga mahasiswa bisa lulus tanpa skripsi. Salah satu jalurnya adalah menulis artikel ilmiah: artikel yang minimal berstatus diterima (accepted) di jurnal nasional terakreditasi atau jurnal internasional bereputasi, dengan mahasiswa sebagai penulis pertama, dapat disetarakan dengan Tugas Akhir. Selengkapnya: Bisa lulus tanpa skripsi (https://ti.unjaya.ac.id/tugas-akhir/).
+
+### Berapa biaya kuliah S-1 Teknologi Informasi Unjaya?
+
+Untuk mahasiswa baru TA 2026/2027 Gelombang Khusus dan Gelombang 1, total biaya pendidikan delapan semester Rp47.000.000, berkisar Rp2,64 juta sampai Rp9,53 juta per semester (SK Rektor Nomor Skep/116/UNJAYA/X/2025). Semester 1 sebesar Rp9.530.000 dan dapat diangsur tiga kali; Gelombang 2 dan 3 menambah Rp500.000 dan Rp1.000.000 di semester 1. Biaya sudah termasuk praktikum, UTS, UAS, dan tugas akhir, belum termasuk pendidikan karakter Achmad Yani Muda, wisuda, dan rekognisi MBKM. Biaya tahun akademik berikutnya diumumkan di pmb.unjaya.ac.id/biaya.
+
+### Bagaimana cara mendaftar?
+
+Pendaftaran mahasiswa baru melalui portal PMB Unjaya di pmb.unjaya.ac.id.
+
+### Apa itu Hack4Defense?
+
+Hack4Defense (hack for defense) adalah tagline Program Studi Teknologi Informasi Unjaya untuk konsentrasi Keamanan Siber, dengan fokus pada sistem pertahanan.
+
+## Sumber
+
+- Data kurikulum: Program Studi Teknologi Informasi Unjaya, 8 November 2026
+- Perpres Nomor 47 Tahun 2023: https://peraturan.bpk.go.id/Details/255542
+- UU Nomor 27 Tahun 2022: https://peraturan.bpk.go.id/Details/229798
+- Laman FTTI: https://ftti.unjaya.ac.id/program-studi-s-1-teknologi-informasi/
+- Staf Pengajar FTTI: https://ftti.unjaya.ac.id/staff-pengajar-ftti-unjaya/

@@ -317,14 +317,14 @@ BNSP skema Cyber Security Analyst (dalam persiapan, https://ti.unjaya.ac.id/sert
 
 ## Peneliti
 
-Statistik Google Scholar per 14 Desember 2026.
+Statistik Google Scholar per 16 Desember 2026.
 
 - Adkhan Sholeh, S.Si., M.Cs.: computer networking, computer system, wireless networking, computer security. 29 sitasi, h-index 3, i10-index 2. Profil: https://ti.unjaya.ac.id/peneliti/adkhan-sholeh/ ; Google Scholar: https://scholar.google.com/citations?user=19rIGd8AAAAJ
-- Alfirna Rizqi Lahitani, S.Kom., M.Eng.: Cybersecurity, Data mining, UI/UX Design, Web Development, Mobile System. 862 sitasi, h-index 6, i10-index 4. Profil: https://ti.unjaya.ac.id/peneliti/alfirna-rizqi-lahitani/ ; Google Scholar: https://scholar.google.com/citations?user=6ssgLCQAAAAJ
-- Arief Ikhwan Wicaksono, S.Kom., M.Cs.: Network Behavior Profiling, Network Anomaly Detection, Cybersecurity. 81 sitasi, h-index 4, i10-index 3. Profil: https://ti.unjaya.ac.id/peneliti/arief-ikhwan-wicaksono/ ; Google Scholar: https://scholar.google.com/citations?user=7IBRX0gAAAAJ
+- Alfirna Rizqi Lahitani, S.Kom., M.Eng.: Cybersecurity, Data mining, UI/UX Design, Web Development, Mobile System. 867 sitasi, h-index 6, i10-index 4. Profil: https://ti.unjaya.ac.id/peneliti/alfirna-rizqi-lahitani/ ; Google Scholar: https://scholar.google.com/citations?user=6ssgLCQAAAAJ
+- Arief Ikhwan Wicaksono, S.Kom., M.Cs.: Network Behavior Profiling, Network Anomaly Detection, Cybersecurity. 82 sitasi, h-index 4, i10-index 3. Profil: https://ti.unjaya.ac.id/peneliti/arief-ikhwan-wicaksono/ ; Google Scholar: https://scholar.google.com/citations?user=7IBRX0gAAAAJ
 - Chanief Budi Setiawan, S.T., M.Eng.: Information Technology, Cyber Security, Network Administration. 64 sitasi, h-index 5, i10-index 2. Profil: https://ti.unjaya.ac.id/peneliti/chanief-budi-setiawan/ ; Google Scholar: https://scholar.google.com/citations?user=x4BPJS4AAAAJ
-- Ir. Dedy Hariyadi, S.T., M.Kom.: Digital Forensics, Cybersecurity, Cybersecurity Engineering. 444 sitasi, h-index 11, i10-index 15. Profil: https://ti.unjaya.ac.id/peneliti/dedy-hariyadi/ ; Google Scholar: https://scholar.google.com/citations?user=oz6ds0EAAAAJ
-- Rama Sahtyawan, S.T., M.Cs.: IoT Engineering, Intelligent IoT Systems, Machine Learning for Cybersecurity. 69 sitasi, h-index 5, i10-index 3. Profil: https://ti.unjaya.ac.id/peneliti/rama-sahtyawan/ ; Google Scholar: https://scholar.google.com/citations?user=wV87W4gAAAAJ
+- Ir. Dedy Hariyadi, S.T., M.Kom.: Digital Forensics, Cybersecurity, Cybersecurity Engineering. 448 sitasi, h-index 11, i10-index 15. Profil: https://ti.unjaya.ac.id/peneliti/dedy-hariyadi/ ; Google Scholar: https://scholar.google.com/citations?user=oz6ds0EAAAAJ
+- Rama Sahtyawan, S.T., M.Cs.: IoT Engineering, Intelligent IoT Systems, Machine Learning for Cybersecurity. 70 sitasi, h-index 5, i10-index 3. Profil: https://ti.unjaya.ac.id/peneliti/rama-sahtyawan/ ; Google Scholar: https://scholar.google.com/citations?user=wV87W4gAAAAJ
 
 ## Pertanyaan umum
 

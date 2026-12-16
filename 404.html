@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Halaman tidak ditemukan - S-1 Teknologi Informasi Unjaya</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<script>
+/* Metode slug: alihkan path konten yang tak dikenal ke beranda.
+   Path probe atau aset (wp-, .php, dotfile, dll.) dibiarkan 404 asli. */
+(function () {
+  try {
+    var p = (location.pathname || '').toLowerCase();
+    var probe =
+      /\.(php|asp|aspx|jsp|cgi|pl|py|rb|env|sql|bak|old|swp|zip|rar|tar|gz|7z|log|ini|conf|ya?ml|json|xml|sh)$/.test(p) ||
+      /(^|\/)(wp-|xmlrpc|wp-admin|wp-login|wp-content|wp-includes|phpmyadmin|administrator|wordpress|joomla|drupal|vendor|cgi-bin|cms|api|\.git|\.env|\.well-known)/.test(p) ||
+      /(^|\/)\.[^\/]+/.test(p);
+    if (!probe) { location.replace('/'); }
+  } catch (e) { /* diam: tampilkan halaman 404 di bawah */ }
+})();
+</script>
+<style>
+:root{--bg:#f6f7f9;--ink:#1e2430;--muted:#5a6472;--accent:#2563eb;--line:#e3e7ee;--chip:#eef2f8}
+@media (prefers-color-scheme:dark){:root{--bg:#0e131d;--ink:#e7ebf2;--muted:#9aa5b5;--accent:#6ea8fe;--line:#273246;--chip:#1d2636}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+  background:var(--bg);color:var(--ink);
+  font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+main{max-width:560px;padding:40px 24px;text-align:center}
+.code{font-size:64px;font-weight:800;letter-spacing:.02em;color:var(--accent);margin:0}
+h1{font-size:22px;margin:6px 0 10px}
+p{color:var(--muted);margin:10px 0}
+.btn{display:inline-block;margin-top:14px;padding:10px 20px;border-radius:10px;
+  background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.links{margin-top:22px;font-size:14px}
+.links a{color:var(--accent);text-decoration:none;margin:0 6px}
+.brand{margin-top:28px;font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <p class="code">404</p>
+  <h1>Halaman tidak ditemukan</h1>
+  <p>Alamat yang Anda tuju tidak ada. Anda akan dialihkan ke beranda. Bila tidak berpindah otomatis, gunakan tombol di bawah.</p>
+  <p><a class="btn" href="/">Kembali ke beranda</a></p>
+  <p class="links">
+    <a href="/keamanan-siber/">Keamanan Siber</a> ·
+    <a href="/kurikulum/">Kurikulum</a> ·
+    <a href="/peneliti/">Peneliti</a> ·
+    <a href="/berita/">Berita</a> ·
+    <a href="/sertifikasi/">Sertifikasi</a>
+  </p>
+  <p class="brand">Prodi S-1 Teknologi Informasi Unjaya &middot; Hack4Defense</p>
+</main>
+</body>
+</html>

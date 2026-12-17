@@ -159,12 +159,12 @@ footer .mark{font-family:var(--font-mono); font-size:.7rem; color:var(--ink-soft
 .avatar:hover{transform:scale(1.03); box-shadow:0 0 0 4px var(--bg), 0 0 0 6px var(--accent);}
 .topic.person{display:grid; grid-template-columns:auto 1fr; grid-template-rows:auto auto 1fr; column-gap:16px; row-gap:4px; align-items:start;}
 .topic.person > .avatar{grid-row:1 / 4;}
-.avatar.sm{width:72px; height:72px; margin:5px; box-shadow:0 0 0 3px var(--bg), 0 0 0 5px var(--accent-2);}
+.avatar.sm{width:2.2cm; height:2.2cm; margin:5px; box-shadow:0 0 0 3px var(--bg), 0 0 0 5px var(--accent-2);}
 .topic.person:hover .avatar.sm{transform:scale(1.05); box-shadow:0 0 0 3px var(--bg), 0 0 0 5px var(--accent);}
 @media (max-width:560px){
   .prof-head{gap:16px; align-items:flex-start;}
   .avatar{width:92px; height:92px; margin:5px;}
-  .avatar.sm{width:60px; height:60px;}
+  .avatar.sm{width:2.2cm; height:2.2cm;}
   .topic.person{column-gap:12px;}
 }
 @media (prefers-reduced-motion: reduce){

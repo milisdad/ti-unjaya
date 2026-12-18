@@ -1,6 +1,6 @@
 # Program Studi Teknologi Informasi, Universitas Jenderal Achmad Yani Yogyakarta
 
-> Program sarjana (S-1) Teknologi Informasi dengan konsentrasi Keamanan Siber (cyber security) bertagline Hack4Defense yang berfokus pada sistem pertahanan, di Fakultas Teknik dan Teknologi Informasi, Universitas Jenderal Achmad Yani Yogyakarta (Unjaya), Sleman, Jogja (Daerah Istimewa Yogyakarta), Indonesia. Diperbarui 2026-11-08.
+> Program sarjana (S-1) Teknologi Informasi dengan konsentrasi Keamanan Siber (cyber security) bertagline Hack4Defense yang berfokus pada sistem pertahanan dan membangun pasukan siber kampus (cyber campus forces), di Fakultas Teknik dan Teknologi Informasi, Universitas Jenderal Achmad Yani Yogyakarta (Unjaya), Sleman, Jogja (Daerah Istimewa Yogyakarta), Indonesia. Diperbarui 2026-11-08.
 
 ## Fakta kunci
 

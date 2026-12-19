@@ -152,6 +152,8 @@ footer .mark{font-family:var(--font-mono); font-size:.7rem; color:var(--ink-soft
 .prof-id h1{margin-bottom:4px;}
 .prof-alt{font-size:.86rem; color:var(--ink-soft);}
 .prof-aff{font-size:.97rem;}
+.edu{margin:0; padding-left:1.15rem; font-size:.97rem;}
+.edu li{margin:2px 0;}
 .chips{list-style:none; padding:0; margin:6px 0 0; display:flex; flex-wrap:wrap; gap:6px 8px;}
 .chips li{font-family:var(--font-mono); font-size:.72rem; color:var(--accent-2); border:1px solid var(--accent-2); border-radius:999px; padding:3px 10px; line-height:1.4;}
 .avatar{width:150px; height:150px; flex:none; margin:6px; object-fit:cover; border-radius:50%; background:var(--surface);

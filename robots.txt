@@ -19,6 +19,7 @@ User-agent: DuckAssistBot
 User-agent: Amazonbot
 User-agent: meta-externalagent
 User-agent: MistralAI-User
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://ti.unjaya.ac.id/sitemap.xml

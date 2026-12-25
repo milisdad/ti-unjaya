@@ -248,4 +248,11 @@
     <loc>https://ti.unjaya.ac.id/ethical-hacking/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
+  <url>
+    <loc>https://ti.unjaya.ac.id/berita/cross-indonesia-2026-open-source-summit-unjaya/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://ti.unjaya.ac.id/assets/berita/cross-2026-unjaya.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>

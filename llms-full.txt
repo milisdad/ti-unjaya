@@ -283,6 +283,12 @@ Halaman: https://ti.unjaya.ac.id/berita/inovasi-keamanan-siber-technovation-2026
 
 Pada 4 Juni 2026 di Auditorium Kampus 1 Unjaya, dua tim mahasiswa konsentrasi Keamanan Siber Prodi Teknologi Informasi tampil di 4th Technovation FTTI 2026. Tim Maling Digital (Mahendra Wibisono, Nofa Anggun, Evelien Fransiska Polnaya, Lisa Rahmawati, Aulia Reisya Barliana) meraih Juara Favorit dengan WiPiDuck-NG, media belajar red teaming yang memakai Raspberry Pi Pico W dan ATtiny85 untuk meniru USB HID dalam lingkungan uji terkendali; pendamping akademik Ir. Dedy Hariyadi, S.T., M.Kom. (mata kuliah Project Based Learning), mentor praktisi FaRa (pendiri NgeSec Yogyakarta). Tim TeknoFas menampilkan TeknoFas MDM, pengelolaan perangkat Android terpusat berbasis perangkat lunak bebas dan sumber terbuka. Sumber: KRJogja, 20 Juni 2026, https://www.krjogja.com/peristiwa/1247433962/mahasiswa-unjaya-kembangkan-inovasi-keamanan-siber
 
+## Berita: CROSS Indonesia 2026, Dedy Hariyadi dan Onno W. Purbo bicara open source
+
+Halaman: https://ti.unjaya.ac.id/berita/cross-indonesia-2026-open-source-summit-unjaya/
+
+Dosen bidang Keamanan Siber Program Studi Teknologi Informasi Unjaya, Ir. Dedy Hariyadi, S.T., M.Kom., menjadi salah satu pembicara CROSS Indonesia 2026 (Cloud Regional Open Source Summit) di Aula Utama Kampus 1 Unjaya, 25-26 April 2026. Ia tampil pada talkshow "Finding the Right Fit: Defining Open Source Standards for Indonesia's Digital Needs" bersama Prof. Onno W. Purbo dan Bambang Purnomosidi. Acara bertema "Mendorong Kedaulatan Digital Indonesia melalui Open Source", diselenggarakan Onno Center bersama Cloud in Asia dan Unjaya, memadukan Open Source Summit dan Ubuntu Release Party. Sumber: KRJogja (Tomi Sujatmiko) dan VIVA Jogja (Fuska Sani Evani), 25 April 2026; laman resmi CROSS 2026.
+
 ## Berita lama (arsip dipulihkan dari Wayback)
 
 - Proyek Mini Security Operation Center mahasiswa TI Unjaya juara di Technovation FTTI 2024 (28 Januari 2025). Mahasiswa TI Unjaya meraih Juara 1 dan Juara Favorit di Technovation FTTI 2024 (24 Desember 2024) lewat proyek Mini Security Operation Center (keterangan prodi), juga menampilkan Mobile Fluxion dan forensik digital kendaraan. Technovation 2024 memamerkan 24 karya; mitra industri a.l. PT Dua Empat Tujuh, Sadasa Akademi Indonesia, Widya Adijaya Nusantara, Devcode.ai. Sumber acara: KRJogja, 22 Januari 2025. Halaman: https://ti.unjaya.ac.id/berita/mini-security-operation-center-raih-prestasi-di-technovation-ftti-2024/

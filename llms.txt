@@ -20,6 +20,8 @@
 
 - [Beranda](https://ti.unjaya.ac.id/): profil prodi, alasan kuliah keamanan siber, topik, ringkasan kurikulum, visi dan misi, FAQ, kontak.
 - [Kuliah keamanan siber di Jogja](https://ti.unjaya.ac.id/keamanan-siber/): konsentrasi (peminatan) Keamanan Siber, dasar hukum pentingnya keamanan siber, kelompok mata kuliah, orientasi pertahanan, riset dan kegiatan, FAQ.
+- [Forensik digital](https://ti.unjaya.ac.id/forensik-digital/): mata kuliah Forensika Digital dan Forensik Perangkat Bergerak, standar SNI ISO/IEC 27037 dan NIST SP 800-86, buku gratis, riset.
+- [Ethical hacking (peretasan beretika)](https://ti.unjaya.ac.id/ethical-hacking/): mata kuliah Peretasan Beretika, penetration testing, pelatihan, orientasi pertahanan.
 - [Kurikulum](https://ti.unjaya.ac.id/kurikulum/): ringkasan Kurikulum 2025 dan 2022, perbedaannya, cara membaca kode mata kuliah, dan jalur lulus tanpa skripsi lewat artikel ilmiah.
 - [Kurikulum 2025](https://ti.unjaya.ac.id/kurikulum/2025/): 58 mata kuliah dengan kode dan SKS per semester.
 - [Kurikulum 2022](https://ti.unjaya.ac.id/kurikulum/2022/): 69 mata kuliah dengan kode dan SKS per semester.

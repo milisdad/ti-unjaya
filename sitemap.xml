@@ -14,15 +14,21 @@
   </url>
   <url>
     <loc>https://ti.unjaya.ac.id/keamanan-siber/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ti.unjaya.ac.id/keamanan-siber/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ti.unjaya.ac.id/en/keamanan-siber/"/>
   </url>
   <url>
     <loc>https://ti.unjaya.ac.id/kurikulum/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ti.unjaya.ac.id/kurikulum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ti.unjaya.ac.id/en/kurikulum/"/>
   </url>
   <url>
     <loc>https://ti.unjaya.ac.id/kurikulum/2025/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ti.unjaya.ac.id/kurikulum/2025/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ti.unjaya.ac.id/en/kurikulum/2025/"/>
   </url>
   <url>
     <loc>https://ti.unjaya.ac.id/kurikulum/2022/</loc>
@@ -30,7 +36,9 @@
   </url>
   <url>
     <loc>https://ti.unjaya.ac.id/peneliti/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ti.unjaya.ac.id/peneliti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ti.unjaya.ac.id/en/peneliti/"/>
   </url>
   <url>
     <loc>https://ti.unjaya.ac.id/peneliti/adkhan-sholeh/</loc>
@@ -84,7 +92,9 @@
   </url>
   <url>
     <loc>https://ti.unjaya.ac.id/tugas-akhir/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ti.unjaya.ac.id/tugas-akhir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ti.unjaya.ac.id/en/tugas-akhir/"/>
   </url>
   <url>
     <loc>https://ti.unjaya.ac.id/berita/best-paper-senastindo-2026-perang-kognitif/</loc>
@@ -199,5 +209,35 @@
     <image:image>
       <image:loc>https://ti.unjaya.ac.id/assets/berita/juara-ctf-2023.jpg</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://ti.unjaya.ac.id/en/keamanan-siber/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ti.unjaya.ac.id/keamanan-siber/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ti.unjaya.ac.id/en/keamanan-siber/"/>
+  </url>
+  <url>
+    <loc>https://ti.unjaya.ac.id/en/kurikulum/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ti.unjaya.ac.id/kurikulum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ti.unjaya.ac.id/en/kurikulum/"/>
+  </url>
+  <url>
+    <loc>https://ti.unjaya.ac.id/en/kurikulum/2025/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ti.unjaya.ac.id/kurikulum/2025/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ti.unjaya.ac.id/en/kurikulum/2025/"/>
+  </url>
+  <url>
+    <loc>https://ti.unjaya.ac.id/en/tugas-akhir/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ti.unjaya.ac.id/tugas-akhir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ti.unjaya.ac.id/en/tugas-akhir/"/>
+  </url>
+  <url>
+    <loc>https://ti.unjaya.ac.id/en/peneliti/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ti.unjaya.ac.id/peneliti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ti.unjaya.ac.id/en/peneliti/"/>
   </url>
 </urlset>

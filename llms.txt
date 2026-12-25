@@ -77,3 +77,12 @@
 - [UU Nomor 27 Tahun 2022](https://peraturan.bpk.go.id/Details/229798)
 
 Topik: keamanan siber (cyber security), hacking dan ethical hacking (peretasan beretika), forensik digital, sistem pertahanan negara dan bela negara di ranah siber, peperangan siber, SOC, red team, OSINT, intelijen ancaman siber.
+
+## English pages
+
+- [Overview (EN)](https://ti.unjaya.ac.id/en/): program profile, curriculum summary, researchers, FAQ.
+- [Study cybersecurity in Jogja (EN)](https://ti.unjaya.ac.id/en/keamanan-siber/): concentration, legal basis, core courses, defense orientation, research, FAQ.
+- [Curriculum (EN)](https://ti.unjaya.ac.id/en/kurikulum/): 2025 and 2022 curricula, differences, course codes, graduating without a thesis.
+- [2025 curriculum (EN)](https://ti.unjaya.ac.id/en/kurikulum/2025/): 58 courses with codes and credits per semester (English names, Indonesian titles in parentheses).
+- [Graduate without a thesis (EN)](https://ti.unjaya.ac.id/en/tugas-akhir/): final project via a research article, requirements, grades, process.
+- [Cybersecurity researchers (EN)](https://ti.unjaya.ac.id/en/peneliti/): six lecturers, fields, Google Scholar and SINTA statistics.

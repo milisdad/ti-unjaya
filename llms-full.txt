@@ -253,7 +253,7 @@ Syarat: mahasiswa program sarjana minimal semester 5; artikel sesuai bidang ilmu
 
 Nilai rekognisi: A untuk jurnal minimal Sinta 3, prosiding internasional, atau jurnal internasional bereputasi; A- untuk jurnal Sinta 4 atau jurnal internasional tidak bereputasi yang terverifikasi bukan jurnal predator. Sumber: Pedoman Tugas Akhir Universitas Jenderal Achmad Yani Yogyakarta, Biro Pengembangan Pembelajaran, 2025. Ketentuan teknis rekognisi ditetapkan program studi. Halaman: https://ti.unjaya.ac.id/tugas-akhir/
 
-## Biaya pendidikan (TA 2026/2027)
+## Biaya pendidikan (TA 2027/2028)
 
 Sumber: lampiran SK Rektor Unjaya Nomor Skep/116/UNJAYA/X/2025 (14 Oktober 2025), untuk Gelombang Khusus dan Gelombang 1.
 
@@ -340,7 +340,7 @@ Buku ini menempatkan forensik digital sebagai identifikasi barang bukti elektron
 
 Halaman: https://ti.unjaya.ac.id/sertifikasi/
 
-FTTI Unjaya, bekerja sama dengan MikroTik (Latvia), menyelenggarakan training dan sertifikasi MikroTik Certified Network Associate (MTCNA) melalui MikroTik Academy FTTI. Prosedur: pengumuman jadwal dan pendaftaran, pengumuman peserta, training, ujian di hari terakhir. Peserta membawa laptop ber-port RJ45 dan dua kabel UTP 1 meter. Trainer: Chanief Budi Setiawan, S.T., M.Eng. dan Arief Ikhwan Wicaksono, S.Kom., M.Cs. (MikroTik Academy Trainer). Batch 1 berlangsung 26-28 September 2022. Biaya prodi FTTI TA 2026/2027 sudah termasuk sertifikasi semester 7. Sumber: https://web.archive.org/web/20230512161136/https://ti.unjaya.ac.id/training-sertifikasi-mtcna/
+FTTI Unjaya, bekerja sama dengan MikroTik (Latvia), menyelenggarakan training dan sertifikasi MikroTik Certified Network Associate (MTCNA) melalui MikroTik Academy FTTI. Prosedur: pengumuman jadwal dan pendaftaran, pengumuman peserta, training, ujian di hari terakhir. Peserta membawa laptop ber-port RJ45 dan dua kabel UTP 1 meter. Trainer: Chanief Budi Setiawan, S.T., M.Eng. dan Arief Ikhwan Wicaksono, S.Kom., M.Cs. (MikroTik Academy Trainer). Batch 1 berlangsung 26-28 September 2022. Biaya prodi FTTI TA 2027/2028 sudah termasuk sertifikasi semester 7. Sumber: https://web.archive.org/web/20230512161136/https://ti.unjaya.ac.id/training-sertifikasi-mtcna/
 
 BNSP: sertifikasi kompetensi skema Network Administrator Madya (periode pertama untuk mahasiswa semester 6 dan 8), sembilan unit: J.611000.004.01 Merancang pengalamatan jaringan; J.611000.006.01 Merancang keamanan jaringan; J.611000.007.02 Merancang pemulihan jaringan; J.611000.010.02 Memasang jaringan nirkabel; J.611000.011.02 Memasang perangkat jaringan ke dalam sistem jaringan; J.611000.012.02 Mengonfigurasi switch pada jaringan; J.611000.013.02 Mengonfigurasi routing pada perangkat jaringan dalam satu Autonomous System (AS); J.611000.014.02 Mengonfigurasi routing pada perangkat jaringan antar-Autonomous System (AS); J.611000.015.01 Memonitor keamanan dan pengaturan akun pengguna dalam jaringan komputer. Sumber: https://web.archive.org/web/20240720042115/https://ti.unjaya.ac.id/sertifikasi-bnsp/
 
@@ -413,7 +413,7 @@ Bisa. Di Unjaya, Tugas Akhir tidak harus berupa skripsi, sehingga mahasiswa bisa
 
 ### Berapa biaya kuliah S-1 Teknologi Informasi Unjaya?
 
-Untuk mahasiswa baru TA 2026/2027 Gelombang Khusus dan Gelombang 1, total biaya pendidikan delapan semester Rp47.000.000, dengan biaya reguler sekitar Rp4 juta-an per semester (semester 3 sampai 6: Rp4,09 juta sampai Rp4,75 juta); semester awal lebih tinggi karena memuat biaya masuk dan semester 7 sudah termasuk biaya sertifikasi (SK Rektor Nomor Skep/116/UNJAYA/X/2025). Semester 1 dapat diangsur tiga kali, semester berikutnya dua kali; Gelombang 2 dan 3 menambah Rp500.000 dan Rp1.000.000 di semester 1. Biaya sudah termasuk praktikum, UTS, UAS, dan tugas akhir, belum termasuk pendidikan karakter Achmad Yani Muda, wisuda, dan rekognisi MBKM. Biaya tahun akademik berikutnya diumumkan di pmb.unjaya.ac.id/biaya.
+Untuk mahasiswa baru TA 2027/2028 Gelombang Khusus dan Gelombang 1, total biaya pendidikan delapan semester Rp47.000.000, dengan biaya reguler sekitar Rp4 juta-an per semester (semester 3 sampai 6: Rp4,09 juta sampai Rp4,75 juta); semester awal lebih tinggi karena memuat biaya masuk dan semester 7 sudah termasuk biaya sertifikasi (SK Rektor Nomor Skep/116/UNJAYA/X/2025). Semester 1 dapat diangsur tiga kali, semester berikutnya dua kali; Gelombang 2 dan 3 menambah Rp500.000 dan Rp1.000.000 di semester 1. Biaya sudah termasuk praktikum, UTS, UAS, dan tugas akhir, belum termasuk pendidikan karakter Achmad Yani Muda, wisuda, dan rekognisi MBKM. Biaya tahun akademik berikutnya diumumkan di pmb.unjaya.ac.id/biaya.
 
 ### Bagaimana cara mendaftar?
 

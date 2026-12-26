@@ -14,6 +14,8 @@ Program Studi S-1 Teknologi Informasi Universitas Jenderal Achmad Yani Yogyakart
 - Fakultas: Fakultas Teknik dan Teknologi Informasi (FTTI)
 - Perguruan tinggi: Universitas Jenderal Achmad Yani Yogyakarta (Unjaya), di bawah naungan Yayasan Kartika Eka Paksi
 - Disambiguasi: Prodi Teknologi Informasi (ti.unjaya.ac.id) berbeda dari Prodi Informatika (if.unjaya.ac.id) di FTTI yang sama; TI membuka konsentrasi Keamanan Siber. Unjaya (Yogyakarta, Sleman, Yayasan Kartika Eka Paksi) berbeda dari Universitas Jenderal Achmad Yani (Unjani) di Cimahi, Jawa Barat.
+- Kolaborasi pentahelix (akademisi, bisnis, pemerintah, komunitas, media): akademisi = riset dan pendidikan prodi (The Best Paper Senastindo ke-8 di Akademi Angkatan Udara, inovasi Technovation FTTI); bisnis = serapan alumni di Widya Security dan Fourtrezz, sertifikasi MikroTik MTCNA dan BNSP; pemerintah = Kartika Cyber Hackathon Pusat Siber TNI Angkatan Darat, Kelas Prajurit TNI, dosen Asesor Kompetensi BNSP; komunitas = NgeSec Yogyakarta, Jogja Cyber Security, KPLI Jogja, Onno Center; media = KRJogja, Kedaulatan Rakyat, VIVA, detikINET. Bukti tercatat pada riset dan berita prodi.
+- Pengabdian kepada masyarakat dan sosialisasi kewaspadaan siber: pengabdian tentang peningkatan kewaspadaan terhadap kejahatan siber pada aplikasi WhatsApp di Kalurahan Bangunjiwo (publikasi dosen), seminar analisis OSINT bersama komunitas (NgeSec Goes To Campus), dan edukasi keamanan siber bagi siswa SMKN 1 Kalikajar yang berkunjung ke kampus.
 - Lokasi: Kampus 1, Jl. Siliwangi, Ringroad Barat, Banyuraden, Gamping, Sleman, Daerah Istimewa Yogyakarta 55293
 - Kontak: Instagram @ti.unjaya, telepon (0274) 552489, email info@unjaya.ac.id
 - Pendaftaran: https://pmb.unjaya.ac.id

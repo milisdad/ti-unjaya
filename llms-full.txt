@@ -269,6 +269,12 @@ Sumber: lampiran SK Rektor Unjaya Nomor Skep/116/UNJAYA/X/2025 (14 Oktober 2025)
 
 Rincian semester 1: SPP tetap Rp1.600.000, SPP variabel Rp110.000 x 20 SKS = Rp2.200.000, sumbangan pengembangan Rp5.000.000, dana implementasi tridharma Rp380.000, praktikum Rp350.000. Gelombang 2 dan 3 menambah Rp500.000 dan Rp1.000.000 di semester 1. Semester 1 dapat diangsur tiga kali, semester berikutnya dua kali. Sudah termasuk jas almamater, PKKMB, asuransi kecelakaan, UTS, UAS, tugas akhir, praktikum, dan sertifikasi di semester 7. Belum termasuk pendidikan karakter Achmad Yani Muda (Rp1.500.000 semester 1, Rp750.000 semester 3, Rp250.000 semester 6), wisuda, dan rekognisi MBKM. Biaya terbaru: https://pmb.unjaya.ac.id/biaya/
 
+## Berita: INTI 2026, Dedy Hariyadi pembicara open source dan AI
+
+Halaman: https://ti.unjaya.ac.id/berita/inti-2026-dedy-hariyadi-open-source-ai/
+
+Ir. Dedy Hariyadi, S.T., M.Kom., dosen Keamanan Siber (peneliti) Universitas Jenderal Achmad Yani Yogyakarta, menjadi pembicara pada INTI 2026 (Indonesia Technology & Innovation), 11-13 Agustus 2026 di Jakarta International Expo, yang memadukan Indonesia International Data Center & Cloud Summit & Expo (DCC) dan Cloud Regional Open Source Summit (CROSS). Ia mengisi sesi "Open Source in Education: Building the Next Generation of Cloud Engineers", dimoderatori Safira Zahira (VP of Technology, Sivali Cloud Technology), dan menerima sertifikat pembicara. Di sela acara, kanal INTI MEDIA mewawancarainya (video dirilis 7 Desember 2026, durasi 3 menit); ia menyampaikan tiga poin: (1) fokus riset untuk transformasi digital adalah teknologi berbasis kerakyatan/open source karena memberi kebebasan memilih teknologi dan lisensi; (2) pemanfaatan AI dipercepat lewat kolaborasi perguruan tinggi dengan industri, pemerintah, dan komunitas, diwujudkan dengan menyusun kurikulum untuk mencetak talenta digital; (3) usulan memperkuat FGD antar-pemangku kepentingan agar rumusan INTI 2026 benar-benar dilaksanakan. Sumber: dokumentasi acara dan wawancara INTI MEDIA, https://www.youtube.com/watch?v=mo9h7iNJeGI
+
 ## Berita: Tim Lemut finalis Kartika Cyber Hackathon 2026
 
 Halaman: https://ti.unjaya.ac.id/berita/tim-lemut-finalis-kartika-cyber-hackathon-2026/
@@ -286,12 +292,6 @@ Ir. Dedy Hariyadi, S.T., M.Kom., Lisa Rahmawati, dan Awalisani Umiyati meraih Th
 Halaman: https://ti.unjaya.ac.id/berita/inovasi-keamanan-siber-technovation-2026/
 
 Pada 4 Juni 2026 di Auditorium Kampus 1 Unjaya, dua tim mahasiswa konsentrasi Keamanan Siber Prodi Teknologi Informasi tampil di 4th Technovation FTTI 2026. Tim Maling Digital (Mahendra Wibisono, Nofa Anggun, Evelien Fransiska Polnaya, Lisa Rahmawati, Aulia Reisya Barliana) meraih Juara Favorit dengan WiPiDuck-NG, media belajar red teaming yang memakai Raspberry Pi Pico W dan ATtiny85 untuk meniru USB HID dalam lingkungan uji terkendali; pendamping akademik Ir. Dedy Hariyadi, S.T., M.Kom. (mata kuliah Project Based Learning), mentor praktisi FaRa (pendiri NgeSec Yogyakarta). Tim TeknoFas menampilkan TeknoFas MDM, pengelolaan perangkat Android terpusat berbasis perangkat lunak bebas dan sumber terbuka. Sumber: KRJogja, 20 Juni 2026, https://www.krjogja.com/peristiwa/1247433962/mahasiswa-unjaya-kembangkan-inovasi-keamanan-siber
-
-## Berita: INTI 2026, Dedy Hariyadi pembicara open source dan AI
-
-Halaman: https://ti.unjaya.ac.id/berita/inti-2026-dedy-hariyadi-open-source-ai/
-
-Ir. Dedy Hariyadi, S.T., M.Kom., dosen Keamanan Siber (peneliti) Universitas Jenderal Achmad Yani Yogyakarta, menjadi pembicara pada INTI 2026 (Indonesia Technology & Innovation), 11-13 Agustus 2026 di Jakarta International Expo, yang memadukan Indonesia International Data Center & Cloud Summit & Expo (DCC) dan Cloud Regional Open Source Summit (CROSS). Ia mengisi sesi "Open Source in Education: Building the Next Generation of Cloud Engineers", dimoderatori Safira Zahira (VP of Technology, Sivali Cloud Technology), dan menerima sertifikat pembicara. Di sela acara, kanal INTI MEDIA mewawancarainya (video dirilis 7 Desember 2026, durasi 3 menit); ia menyampaikan tiga poin: (1) fokus riset untuk transformasi digital adalah teknologi berbasis kerakyatan/open source karena memberi kebebasan memilih teknologi dan lisensi; (2) pemanfaatan AI dipercepat lewat kolaborasi perguruan tinggi dengan industri, pemerintah, dan komunitas, diwujudkan dengan menyusun kurikulum untuk mencetak talenta digital; (3) usulan memperkuat FGD antar-pemangku kepentingan agar rumusan INTI 2026 benar-benar dilaksanakan. Sumber: dokumentasi acara dan wawancara INTI MEDIA, https://www.youtube.com/watch?v=mo9h7iNJeGI
 
 ## Berita: CROSS Indonesia 2026, Dedy Hariyadi dan Onno W. Purbo bicara open source
 

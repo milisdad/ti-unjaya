@@ -84,7 +84,7 @@
   </url>
   <url>
     <loc>https://ti.unjaya.ac.id/berita/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://ti.unjaya.ac.id/berita/inovasi-keamanan-siber-technovation-2026/</loc>
@@ -247,6 +247,22 @@
   <url>
     <loc>https://ti.unjaya.ac.id/ethical-hacking/</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ti.unjaya.ac.id/berita/mtcna-2026-mahasiswa-ti-unjaya-lulus-100-persen/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://ti.unjaya.ac.id/assets/berita/mtcna-2026-foto-bersama.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ti.unjaya.ac.id/assets/berita/mtcna-2026-materi-jaringan.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ti.unjaya.ac.id/assets/berita/mtcna-2026-praktik-lab.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ti.unjaya.ac.id/assets/berita/mtcna-2026-pendampingan.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://ti.unjaya.ac.id/berita/inti-2026-dedy-hariyadi-open-source-ai/</loc>

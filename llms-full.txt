@@ -4,7 +4,7 @@
 
 Program Studi S-1 Teknologi Informasi Universitas Jenderal Achmad Yani Yogyakarta (Unjaya), konsentrasi Keamanan Siber, tagline Hack4Defense, di Yogyakarta (Jogja). Topik: keamanan siber (cyber security, cybersecurity), hacking dan ethical hacking (peretasan beretika), penetration testing, forensik digital (digital forensics), sistem pertahanan negara dan bela negara di ranah siber, peperangan siber (cyber warfare), perang kognitif (cognitive warfare), perang informasi (information warfare), pasukan siber dan pasukan siber kampus (cyber force, cyber campus forces), pertahanan siber, Security Operations Center (SOC), red team, OSINT, intelijen ancaman siber (threat intelligence), analisis malware, kriptografi, audit keamanan informasi. Orientasi pada sistem pertahanan negara dan penguatan ketahanan nasional.
 
-> Program Studi S-1 Teknologi Informasi Universitas Jenderal Achmad Yani Yogyakarta (Unjaya), dengan kekhususan keamanan siber (cyber security) bertagline Hack4Defense yang berfokus pada sistem pertahanan: ethical hacking, forensik digital, dan pasukan siber kampus (cyber campus forces). Sumber: https://ti.unjaya.ac.id/. Diperbarui 2026-12-26.
+> Program Studi S-1 Teknologi Informasi Universitas Jenderal Achmad Yani Yogyakarta (Unjaya), dengan kekhususan keamanan siber (cyber security) bertagline Hack4Defense yang berfokus pada sistem pertahanan: ethical hacking, forensik digital, dan pasukan siber kampus (cyber campus forces). Sumber: https://ti.unjaya.ac.id/. Diperbarui 2026-12-29.
 
 ## Profil
 
@@ -268,6 +268,12 @@ Sumber: lampiran SK Rektor Unjaya Nomor Skep/116/UNJAYA/X/2025 (14 Oktober 2025)
 - Total delapan semester: Rp47.000.000
 
 Rincian semester 1: SPP tetap Rp1.600.000, SPP variabel Rp110.000 x 20 SKS = Rp2.200.000, sumbangan pengembangan Rp5.000.000, dana implementasi tridharma Rp380.000, praktikum Rp350.000. Gelombang 2 dan 3 menambah Rp500.000 dan Rp1.000.000 di semester 1. Semester 1 dapat diangsur tiga kali, semester berikutnya dua kali. Sudah termasuk jas almamater, PKKMB, asuransi kecelakaan, UTS, UAS, tugas akhir, praktikum, dan sertifikasi di semester 7. Belum termasuk pendidikan karakter Achmad Yani Muda (Rp1.500.000 semester 1, Rp750.000 semester 3, Rp250.000 semester 6), wisuda, dan rekognisi MBKM. Biaya terbaru: https://pmb.unjaya.ac.id/biaya/
+
+## Berita: MTCNA 2026, seluruh mahasiswa TI Unjaya lulus 100 persen
+
+Halaman: https://ti.unjaya.ac.id/berita/mtcna-2026-mahasiswa-ti-unjaya-lulus-100-persen/
+
+Seluruh mahasiswa Program Studi Teknologi Informasi Universitas Jenderal Achmad Yani Yogyakarta (Unjaya) yang mengikuti sertifikasi MikroTik Certified Network Associate (MTCNA) 2026 dinyatakan lulus. Pelatihan dan ujian berlangsung dua hari, 7-8 Desember 2026, di Laboratorium Fakultas Teknik dan Teknologi Informasi (FTTI) Unjaya, melalui MikroTik Academy FTTI Unjaya. Tingkat kelulusan 100 persen pada kesempatan pertama (first take) dengan nilai rerata kelas 86. Trainer: Arief Ikhwan Wicaksono, S.Kom., M.Cs. dan Chanief Budi Setiawan, S.T., M.Eng. Materi hari pertama: Introduction, Basic Configuration, Bridge & Switch, dan Route; hari kedua: Routing, Wireless, dan Firewall & Quality of Service (QoS). Chanief Budi Setiawan menyebut MTCNA sebagai salah satu kompetensi keahlian jaringan komputer yang menjadi fondasi bidang keamanan siber dan diakui secara internasional. Ketua Program Studi Rama Sahtyawan menilai sertifikasi ini langkah awal meniti karier sebagai pranata jaringan komputer yang berkompeten. Penyelenggaraan ini melanjutkan sertifikasi MikroTik sebelumnya di prodi (2024, lulus 34 dari 35 mahasiswa). Sumber: dokumentasi kegiatan dan keterangan trainer serta Ketua Program Studi.
 
 ## Berita: INTI 2026, Dedy Hariyadi pembicara open source dan AI
 

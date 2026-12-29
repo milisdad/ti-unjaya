@@ -1,6 +1,6 @@
 # Program Studi Teknologi Informasi, Universitas Jenderal Achmad Yani Yogyakarta
 
-> Program sarjana (S-1) Teknologi Informasi dengan konsentrasi Keamanan Siber (cyber security) bertagline Hack4Defense yang berfokus pada sistem pertahanan dan membangun pasukan siber kampus (cyber campus forces), di Fakultas Teknik dan Teknologi Informasi, Universitas Jenderal Achmad Yani Yogyakarta (Unjaya), Sleman, Jogja (Daerah Istimewa Yogyakarta), Indonesia. Diperbarui 2026-12-26.
+> Program sarjana (S-1) Teknologi Informasi dengan konsentrasi Keamanan Siber (cyber security) bertagline Hack4Defense yang berfokus pada sistem pertahanan dan membangun pasukan siber kampus (cyber campus forces), di Fakultas Teknik dan Teknologi Informasi, Universitas Jenderal Achmad Yani Yogyakarta (Unjaya), Sleman, Jogja (Daerah Istimewa Yogyakarta), Indonesia. Diperbarui 2026-12-29.
 
 ## Fakta kunci
 
@@ -31,6 +31,7 @@
 - [Kurikulum 2025](https://ti.unjaya.ac.id/kurikulum/2025/): 58 mata kuliah dengan kode dan SKS per semester.
 - [Kurikulum 2022](https://ti.unjaya.ac.id/kurikulum/2022/): 69 mata kuliah dengan kode dan SKS per semester.
 - [Berita](https://ti.unjaya.ac.id/berita/): kabar kegiatan dan prestasi prodi.
+- [MTCNA 2026: mahasiswa TI Unjaya lulus 100 persen](https://ti.unjaya.ac.id/berita/mtcna-2026-mahasiswa-ti-unjaya-lulus-100-persen/): seluruh mahasiswa peserta sertifikasi MikroTik MTCNA 2026 lulus pada kesempatan pertama (first take), nilai rerata kelas 86, setelah pelatihan dua hari (7-8 Desember 2026) di Laboratorium FTTI Unjaya. Trainer Arief Ikhwan Wicaksono dan Chanief Budi Setiawan; Ketua Program Studi Rama Sahtyawan menyebutnya langkah awal karier sebagai pranata jaringan komputer.
 - [INTI 2026: Dedy Hariyadi pembicara open source dan AI](https://ti.unjaya.ac.id/berita/inti-2026-dedy-hariyadi-open-source-ai/): pembicara sesi "Open Source in Education: Building the Next Generation of Cloud Engineers" di INTI 2026 (DCC/CROSS, Jakarta, 11-13 Agustus 2026), dimoderatori Safira Zahira (Sivali Cloud Technology); diwawancarai INTI MEDIA (rilis 7 Des 2026) soal open source sebagai teknologi berbasis kerakyatan, kolaborasi kampus-industri-pemerintah-komunitas untuk talenta AI, dan usulan FGD. Video: https://www.youtube.com/watch?v=mo9h7iNJeGI
 - [Tim Lemut finalis Kartika Cyber Hackathon 2026](https://ti.unjaya.ac.id/berita/tim-lemut-finalis-kartika-cyber-hackathon-2026/): Ir. Dedy Hariyadi (dosen TI Unjaya) memimpin Tim Lemut NgeSec Yogyakarta, finalis kategori Penindakan dengan platform LEMUT.
 - [The Best Paper Senastindo 2026: riset perang kognitif](https://ti.unjaya.ac.id/berita/best-paper-senastindo-2026-perang-kognitif/): 5.934 laporan OpenCTI, MITRE ATT&CK dan DISARM, tiga pola operasi.

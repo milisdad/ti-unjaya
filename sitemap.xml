@@ -251,6 +251,19 @@
   <url>
     <loc>https://ti.unjaya.ac.id/berita/kaleidoskop-2026-publikasi-dan-hibah-dosen-ti-unjaya/</loc>
     <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ti.unjaya.ac.id/berita/kaleidoskop-2026-publikasi-dan-hibah-dosen-ti-unjaya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ti.unjaya.ac.id/en/berita/kaleidoskop-2026-publikasi-dan-hibah-dosen-ti-unjaya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ti.unjaya.ac.id/berita/kaleidoskop-2026-publikasi-dan-hibah-dosen-ti-unjaya/"/>
+    <image:image>
+      <image:loc>https://ti.unjaya.ac.id/assets/berita/kaleidoskop-2026-dosen.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ti.unjaya.ac.id/en/berita/kaleidoskop-2026-publikasi-dan-hibah-dosen-ti-unjaya/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ti.unjaya.ac.id/berita/kaleidoskop-2026-publikasi-dan-hibah-dosen-ti-unjaya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ti.unjaya.ac.id/en/berita/kaleidoskop-2026-publikasi-dan-hibah-dosen-ti-unjaya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ti.unjaya.ac.id/berita/kaleidoskop-2026-publikasi-dan-hibah-dosen-ti-unjaya/"/>
     <image:image>
       <image:loc>https://ti.unjaya.ac.id/assets/berita/kaleidoskop-2026-dosen.jpg</image:loc>
     </image:image>

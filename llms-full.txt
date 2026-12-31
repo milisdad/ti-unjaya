@@ -269,6 +269,12 @@ Sumber: lampiran SK Rektor Unjaya Nomor Skep/116/UNJAYA/X/2025 (14 Oktober 2025)
 
 Rincian semester 1: SPP tetap Rp1.600.000, SPP variabel Rp110.000 x 20 SKS = Rp2.200.000, sumbangan pengembangan Rp5.000.000, dana implementasi tridharma Rp380.000, praktikum Rp350.000. Gelombang 2 dan 3 menambah Rp500.000 dan Rp1.000.000 di semester 1. Semester 1 dapat diangsur tiga kali, semester berikutnya dua kali. Sudah termasuk jas almamater, PKKMB, asuransi kecelakaan, UTS, UAS, tugas akhir, praktikum, dan sertifikasi di semester 7. Belum termasuk pendidikan karakter Achmad Yani Muda (Rp1.500.000 semester 1, Rp750.000 semester 3, Rp250.000 semester 6), wisuda, dan rekognisi MBKM. Biaya terbaru: https://pmb.unjaya.ac.id/biaya/
 
+## Berita: CSI-LCI 2026, seluruh mahasiswa TI Unjaya lulus 100 persen
+
+Halaman: https://ti.unjaya.ac.id/berita/csi-lci-2026-mahasiswa-ti-unjaya-lulus-100-persen/
+
+Seluruh mahasiswa angkatan 2023 Program Studi Teknologi Informasi Universitas Jenderal Achmad Yani Yogyakarta (Unjaya) yang mengikuti sertifikasi CSI Linux Certified Investigator (CSI-LCI) dinyatakan lulus, dengan tingkat kelulusan 100 persen. Sertifikasi dilaksanakan pada 5 November 2026 melalui platform CSI Linux Academy dan terintegrasi dengan Mata Kuliah Digital Forensik yang diampu Ir. Dedy Hariyadi, S.T., M.Kom. Rangkaian pembelajaran mencakup modul Introduction to Cyber Investigations dengan pengakuan 80 jam Continuing Professional Education (CPE), tercantum dalam Certificate of Completion dari CSI Linux Academy tertanggal 5 November 2026. Kegiatan memperkuat kompetensi mahasiswa di bidang investigasi siber dan forensik digital: pemeriksaan bukti digital, analisis insiden keamanan, dan investigasi aktivitas siber. Penyelenggaraan ini melanjutkan sertifikasi CSI Linux Certified Investigator sebelumnya di prodi (2024, untuk angkatan 2020 dan 2021). Sumber: dokumentasi kegiatan dan keterangan prodi; Certificate of Completion CSI Linux Academy.
+
 ## Berita: MTCNA 2026, seluruh mahasiswa TI Unjaya lulus 100 persen
 
 Halaman: https://ti.unjaya.ac.id/berita/mtcna-2026-mahasiswa-ti-unjaya-lulus-100-persen/

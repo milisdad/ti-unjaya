@@ -6,8 +6,15 @@
 <atom:link href="https://ti.unjaya.ac.id/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Kabar kegiatan dan prestasi Program Studi S-1 Teknologi Informasi Universitas Jenderal Achmad Yani Yogyakarta, konsentrasi Keamanan Siber (Hack4Defense).</description>
 <language>id</language>
-<lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0700</lastBuildDate>
+<lastBuildDate>Mon, 04 Jan 2027 00:00:00 +0700</lastBuildDate>
 <generator>skrip statis ti.unjaya.ac.id</generator>
+<item>
+<title>Jogja, Kota Tempat Lahirnya Keamanan Siber Indonesia</title>
+<link>https://ti.unjaya.ac.id/berita/jogja-kota-lahirnya-keamanan-siber-indonesia/</link>
+<guid isPermaLink="true">https://ti.unjaya.ac.id/berita/jogja-kota-lahirnya-keamanan-siber-indonesia/</guid>
+<pubDate>Mon, 04 Jan 2027 00:00:00 +0700</pubDate>
+<description>Akar keamanan siber Indonesia lahir di Yogyakarta: persandian negara 4 April 1946, Museum Sandi, dan radio perjuangan PC-2 yang mengabarkan Serangan Umum 1 Maret 1949 ke dunia. TI Unjaya meneruskannya lewat Hack4Defense.</description>
+</item>
 <item>
 <title>Jogja Kota Hacker: daftar komunitas hacker di Jogja</title>
 <link>https://ti.unjaya.ac.id/berita/jogja-kota-hacker/</link>

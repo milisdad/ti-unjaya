@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">Rute berita bersandi Serangan Umum 1 Maret 1949</title>
+  <desc id="desc">Peta rute perpindahan berita bersandi yang diamankan para Code Officer (CDO): Markas Banaran dan Rumah Sandi Dukuh di Menoreh, Radio PC-2 Playen, PDRI Sumatera Barat, Aceh, Rangoon, New Delhi, hingga Markas PBB.</desc>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#CBBF9C" stroke-width="1" opacity=".5"/>
+    </pattern>
+  </defs>
+
+  <!-- parchment -->
+  <rect x="0" y="0" width="1200" height="600" rx="18" fill="#E9E1CB"/>
+  <rect x="0" y="0" width="1200" height="600" rx="18" fill="url(#grid)"/>
+  <rect x="6" y="6" width="1188" height="588" rx="14" fill="none" stroke="#B9AD86" stroke-width="2" stroke-dasharray="2 8"/>
+
+  <!-- title -->
+  <text x="60" y="74" font-family="'Arial Narrow',Arial,sans-serif" font-size="40" font-weight="700" letter-spacing="1" fill="#2E2A1E">RUTE BERITA BERSANDI</text>
+  <text x="62" y="102" font-family="'Courier New',monospace" font-size="16" font-weight="700" letter-spacing="1" fill="#6E6345">SERANGAN UMUM 1 MARET 1949 · DIAMANKAN PARA CODE OFFICER (CDO)</text>
+
+  <!-- compass -->
+  <g transform="translate(1118 92)" stroke="#8A7E5C" stroke-width="2" stroke-linejoin="round">
+    <circle r="22" fill="none"/>
+    <path d="M0 -20 L6 0 L0 20 L-6 0 Z" fill="#9C5A16" stroke="none"/>
+    <path d="M-20 0 L0 -6 L20 0 L0 6 Z" fill="#C9BE9C" stroke="none"/>
+    <text x="0" y="-26" text-anchor="middle" font-family="'Courier New',monospace" font-size="12" font-weight="700" fill="#6E6345" stroke="none">U</text>
+  </g>
+
+  <!-- route line -->
+  <polyline points="120,360 280,305 440,360 600,305 760,360 920,305 1080,360" fill="none" stroke="#9C5A16" stroke-width="3.5" stroke-dasharray="2 9" stroke-linecap="round"/>
+
+  <!-- direction arrows -->
+  <g fill="#9C5A16">
+    <path d="M-6 -5 L8 0 L-6 5 Z" transform="translate(200 332.5) rotate(-19)"/>
+    <path d="M-6 -5 L8 0 L-6 5 Z" transform="translate(360 332.5) rotate(19)"/>
+    <path d="M-6 -5 L8 0 L-6 5 Z" transform="translate(520 332.5) rotate(-19)"/>
+    <path d="M-6 -5 L8 0 L-6 5 Z" transform="translate(680 332.5) rotate(19)"/>
+    <path d="M-6 -5 L8 0 L-6 5 Z" transform="translate(840 332.5) rotate(-19)"/>
+    <path d="M-6 -5 L8 0 L-6 5 Z" transform="translate(1000 332.5) rotate(19)"/>
+  </g>
+
+  <!-- bersandi padlock badge mid-route -->
+  <g transform="translate(520 300)" stroke="#2E2A1E" stroke-width="2.5" stroke-linejoin="round">
+    <circle r="17" fill="#F3EEDD"/>
+    <path d="M-7 -1 a7 7 0 0 1 14 0 v3" fill="none" stroke="#9C5A16" stroke-width="3.5"/>
+    <rect x="-9" y="2" width="18" height="13" rx="3" fill="#9C5A16" stroke="none"/>
+    <circle cx="0" cy="7.5" r="1.8" fill="#F3EEDD" stroke="none"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="'Courier New',monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#9C5A16" stroke="none">BERSANDI</text>
+  </g>
+
+  <!-- node icons (above low nodes) -->
+  <g stroke="#2E2A1E" stroke-width="2" stroke-linejoin="round">
+    <!-- n1 sealed envelope -->
+    <g transform="translate(120 322)">
+      <rect x="-16" y="-11" width="32" height="22" rx="2" fill="#F3EEDD"/>
+      <path d="M-16 -9 L0 3 L16 -9" fill="none"/>
+      <rect x="6" y="2" width="11" height="9" rx="2" fill="#9C5A16" stroke="none"/>
+      <path d="M8 2 a3 3 0 0 1 7 0" fill="none" stroke="#9C5A16" stroke-width="2"/>
+    </g>
+    <!-- n3 mountains -->
+    <g transform="translate(440 322)">
+      <path d="M-18 12 L-4 -10 L6 6 L12 -4 L20 12 Z" fill="#5B6B4F"/>
+    </g>
+    <!-- n5 pagoda (Rangoon) -->
+    <g transform="translate(760 322)">
+      <path d="M0 -14 L10 6 L-10 6 Z" fill="#9C5A16"/>
+      <rect x="-8" y="6" width="16" height="8" fill="#B07A3A"/>
+    </g>
+    <!-- n7 globe (PBB) -->
+    <g transform="translate(1080 320)">
+      <circle r="14" fill="#1F6F63"/>
+      <path d="M-14 0 H14 M0 -14 V14 M-10 -7 Q0 0 10 -7 M-10 7 Q0 0 10 7" fill="none" stroke="#E9E1CB" stroke-width="1.6"/>
+    </g>
+  </g>
+
+  <!-- n2 radio waves -->
+  <g fill="none" stroke="#9C5A16" stroke-linecap="round" opacity=".9">
+    <path d="M300 292 A16 16 0 0 1 308 306" stroke-width="3"/>
+    <path d="M308 283 A27 27 0 0 1 320 306" stroke-width="2.6" opacity=".7"/>
+  </g>
+
+  <!-- nodes -->
+  <g stroke="#2E2A1E" stroke-width="3">
+    <circle cx="120" cy="360" r="25" fill="#1F6F63"/>
+    <circle cx="280" cy="305" r="25" fill="#1F6F63"/>
+    <circle cx="440" cy="360" r="25" fill="#1F6F63"/>
+    <circle cx="600" cy="305" r="25" fill="#1F6F63"/>
+    <circle cx="760" cy="360" r="25" fill="#1F6F63"/>
+    <circle cx="920" cy="305" r="25" fill="#1F6F63"/>
+    <circle cx="1080" cy="360" r="28" fill="#9C5A16"/>
+    <circle cx="1080" cy="360" r="25" fill="#1F6F63"/>
+  </g>
+  <g fill="#F3EEDD" font-family="'Arial Narrow',Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle">
+    <text x="120" y="369">1</text>
+    <text x="280" y="314">2</text>
+    <text x="440" y="369">3</text>
+    <text x="600" y="314">4</text>
+    <text x="760" y="369">5</text>
+    <text x="920" y="314">6</text>
+    <text x="1080" y="369">7</text>
+  </g>
+
+  <!-- labels -->
+  <g font-family="'Courier New',monospace" text-anchor="middle" fill="#2E2A1E">
+    <!-- low nodes: label below -->
+    <text x="120" y="401" font-size="15" font-weight="700">MARKAS BANARAN &amp;</text>
+    <text x="120" y="419" font-size="15" font-weight="700">RUMAH SANDI DUKUH</text>
+    <text x="120" y="436" font-size="12" fill="#6E6345">Samigaluh, Kulon Progo</text>
+
+    <text x="440" y="404" font-size="17" font-weight="700">PDRI</text>
+    <text x="440" y="422" font-size="13" fill="#6E6345">Sumatera Barat</text>
+
+    <text x="760" y="404" font-size="17" font-weight="700">RANGOON</text>
+    <text x="760" y="422" font-size="13" fill="#6E6345">Burma</text>
+
+    <text x="1080" y="406" font-size="17" font-weight="700">MARKAS PBB</text>
+    <text x="1080" y="424" font-size="13" fill="#6E6345">Dewan Keamanan</text>
+
+    <!-- high nodes: label above -->
+    <text x="280" y="258" font-size="17" font-weight="700">RADIO PC-2</text>
+    <text x="280" y="276" font-size="13" fill="#6E6345">Playen, Gunungkidul</text>
+
+    <text x="600" y="270" font-size="17" font-weight="700">ACEH</text>
+
+    <text x="920" y="258" font-size="17" font-weight="700">NEW DELHI</text>
+    <text x="920" y="276" font-size="13" fill="#6E6345">India</text>
+  </g>
+
+  <!-- footer note -->
+  <text x="60" y="556" font-family="'Courier New',monospace" font-size="13" fill="#6E6345">Jalur relai radio AURI · pesan dilindungi sandi Dinas Code sepanjang rute</text>
+</svg>
